@@ -35,7 +35,7 @@ The whole network is carved from **10.50.0.0/23** using VLSM, largest subnet fir
 
 VLAN 99 is reused at both sites on purpose. The sites are separate Layer 2 networks joined by routers, so each VLAN 99 is its own subnet.
 
-The full subnet plan and device addressing table are in [`docs/ridgeline-freight-addressing.xlsx`](docs/ridgeline-freight-addressing.xlsx).
+The full subnet plan and device addressing table are in [`docs/01-addressing-plan.md`](docs/01-addressing-plan.md). The original spreadsheet is in [`docs/ridgeline-freight-addressing.xlsx`](docs/ridgeline-freight-addressing.xlsx).
 
 ## Progress
 
